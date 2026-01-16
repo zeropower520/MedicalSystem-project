@@ -426,3 +426,5 @@ void MainWindow::updateStatusBar()
     
     m_statusLabel->setText(statusText);
 }
+/ /   A d d   f o r m   v a l i d a t i o n   f o r   p a t i e n t   s u b m i s s i o n  
+ 
