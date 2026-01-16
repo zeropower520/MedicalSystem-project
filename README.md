@@ -293,3 +293,5 @@ appMedicalSystem.exe  # Windows
 - 实现数据库备份和恢复功能
 - 实现数据导入导出功能
 - 实现网络通信功能
+\ n # #   I n s t a l l a t i o n   I n s t r u c t i o n s \ n 1 .   C l o n e   t h e   r e p o s i t o r y \ n 2 .   O p e n   w i t h   Q t   C r e a t o r \ n 3 .   B u i l d   a n d   r u n  
+ 
